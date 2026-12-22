@@ -119,4 +119,9 @@ The suffix of each `image_XXXXX_*.tif` gives its lighting condition: `Point` (po
 
 ## License
 
-This project is released under the [MIT License](LICENSE).
+GeoUniPS is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+It permits commercial use, modification, and redistribution, subject to its
+notice requirements and the exclusion of Anthropic and other parties defined
+in Section 2. This exclusion also applies to derivative works.
+
+Third-party components remain subject to their respective licenses.
